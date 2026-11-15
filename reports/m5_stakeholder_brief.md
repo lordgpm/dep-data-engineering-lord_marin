@@ -8,11 +8,11 @@ The four categories are subreddits, not a text classifier: phr4friends (platonic
 
 ## Main finding
 
-Makati has the highest volume per resident by a wide margin: about 2,894 posts per 100,000 residents, compared with 746 in Manila and 593 in Quezon City. It also has the highest platonic (464) and sexual (400) posts per 100,000. Its late-night share is lower (19.6%), and sexual posts are only 13.8% of its total, so it is a large general market rather than a sexual-skewed one.
+On city-tagged posts, Makati has the highest volume per resident by a wide margin: about 2,894 posts per 100,000 residents, compared with 746 in Manila and 593 in Quezon City. It also has the highest platonic (464) and sexual (400) posts per 100,000, and it stays on top in every month of the window. Its late-night share is lower (19.6%), and sexual posts are only 13.8% of its total, so it is a large general market rather than a sexual-skewed one.
 
-Pasay has the highest sexual share (36.1%) and a late-night share of 24.9%, but its sexual rate is 155 per 100,000, below Makati's 400. So Pasay is the most sexual-skewed city, not the biggest sexual market by population. Muntinlupa and Taguig have the highest platonic shares (18.5% and 16.9%), while Makati still has the highest platonic posts per 100,000.
+Pasay has the highest sexual share (36.1%) and a late-night share of 24.9% (city-tagged posts), but its sexual rate is 155 per 100,000, below Makati's 400. So Pasay is the most sexual-skewed city, not the biggest sexual market by population. Muntinlupa and Taguig have the highest platonic shares (18.5% and 16.9%), while Makati still has the highest platonic posts per 100,000. Across the 12 full months, NCR city-tagged platonic volume holds steady at about 4 to 5 posts per 100,000 a month, while sexual posts climb from about 2 to 12 per 100,000 a month.
 
-Age matters too. Under-30 posts are mostly platonic (60% for 18-24, 65% for 25-29), while 35+ posts are mostly sexual (57%). Late-night share stays between 26% and 28% across the 12 full months, so timing is stable enough to plan around.
+On all age-tagged posts in the three intent subreddits, under-30 posts are mostly platonic (60% for 18-24, 65% for 25-29), while 35+ posts are mostly sexual (57%). Late-night share stays between 26% and 28% (all posts) across the 12 full months, so timing is stable enough to plan around.
 
 ## What I would do
 

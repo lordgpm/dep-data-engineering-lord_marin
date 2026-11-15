@@ -147,27 +147,32 @@ I am taking Path B. The project question is descriptive, so this phase extends
 the city and intent analysis instead of forcing a predictive model.
 
 - `notebooks/05_segments.ipynb` compares cities, age bands, and months. It saves
-  `fig6`-`fig9` in `output/figures/` and the KPI tables in `output/tables/`
-  (local only).
+  `fig6`-`fig12` in `output/figures/` and the aggregate KPI tables in
+  `output/tables/` (committed so downstream steps can reuse them without a rerun).
 - `reports/m5_stakeholder_brief.md` is the one-page brief for community builders
   and LGU health teams.
 
 **KPIs:** posts per 100,000 residents, late-night share (10 PM to 2 AM), platonic
-posts per 100,000, and sexual posts per 100,000. The city table also shows general
-r4r and romantic rates. The four categories are subreddits, not a text-level
-intent classifier, so I compare them separately instead of pooling them into one
-intent share. Definitions and caveats are in the notebook.
+posts per 100,000, and sexual posts per 100,000. City KPIs use city-tagged posts
+in the 16 NCR cities; the monthly late-night trend and age-band intent shares use
+all posts and are labeled accordingly. The city table also shows general r4r and
+romantic rates. The four categories are subreddits, not a text-level intent
+classifier, so I compare them separately instead of pooling them into one intent
+share. Definitions and caveats are in the notebook.
 
-**Run after the M4 notebook:**
+**Run after the M4 notebook (optional if reusing committed outputs):**
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace notebooks/05_segments.ipynb
 ```
 
-**Main findings:** Makati has the highest per-capita volume and the highest
-platonic and sexual posts per 100,000. Pasay has the most sexual-skewed mix;
-Muntinlupa and Taguig have the highest platonic shares. Under-30 posters lean
-platonic, while 35+ leans sexual. Late-night share is stable at about 26-28%.
+**Main findings:** On city-tagged posts, Makati has the highest per-capita volume
+and the highest platonic and sexual posts per 100,000 in every month. Pasay has
+the most sexual-skewed mix; Muntinlupa and Taguig have the highest platonic
+shares. Across the 12 full months, NCR city-tagged platonic posts per 100,000
+stay flat (~4-5/month) while sexual posts per 100,000 climb from ~2 to ~12/month.
+Under-30 posters lean platonic while 35+ leans sexual (all age-tagged posts).
+Late-night share is stable at about 26-28% (all posts).
 
 The notebook also compares city-tagged and untagged posts. Untagged posts are
 more late-night and more platonic, so the city results are a city-only view, not
