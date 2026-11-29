@@ -178,6 +178,19 @@ The notebook also compares city-tagged and untagged posts. Untagged posts are
 more late-night and more platonic, so the city results are a city-only view, not
 a description of all posts.
 
+## Live Dashboard (M6)
+
+The project is deployed to GitHub Pages:
+https://lordgpm.github.io/dep-data-engineering-lord_marin/
+
+`dashboard/index.html` is a single static page that presents the question, the
+KPIs, and the charts for someone who has not seen the project before. The
+figures it uses are copied into `dashboard/assets/` because the Pages workflow
+(`.github/workflows/pages.yml`) only uploads the `dashboard/` folder. Any push
+to `main` that touches `dashboard/` redeploys the site automatically.
+
+A short demo script is in `reports/demo_script.md`.
+
 ## Setup Instructions
 To set up the data ingestion environment:
 

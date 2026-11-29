@@ -3,20 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My DEP Project</title>
+  <title>Temporal Dynamics of Connection-Seeking in PH r4r Subreddits</title>
   <style>
+    html { scroll-padding-top: 3.5rem; }
     body {
       font-family: system-ui, sans-serif;
       max-width: 860px;
-      margin: 2rem auto;
+      margin: 0 auto;
       padding: 0 1.5rem;
       color: #1a1a1a;
       line-height: 1.6;
     }
+    header { padding-top: 2rem; }
     h1 { font-size: 2rem; margin-bottom: 0.25rem; }
     .subtitle { color: #555; margin-bottom: 2rem; }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 0.6rem 0;
+      font-size: 0.85rem;
+      z-index: 10;
+    }
+    nav a { color: #555; text-decoration: none; margin-right: 0.9rem; white-space: nowrap; }
+    nav a:hover { color: #1a1a1a; text-decoration: underline; }
     section { margin-bottom: 2.5rem; }
     h2 { font-size: 1.2rem; border-bottom: 2px solid #e5e5e5; padding-bottom: 0.4rem; }
+    h3 { font-size: 1rem; margin-bottom: 0.25rem; }
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -31,72 +45,207 @@
     }
     .kpi-value { font-size: 1.8rem; font-weight: 700; }
     .kpi-label { font-size: 0.85rem; color: #666; margin-top: 0.25rem; }
-    .chart-placeholder {
-      background: #f0f0f0;
-      border-radius: 8px;
-      height: 240px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #999;
-      font-size: 0.9rem;
-      margin-top: 1rem;
+    .scope {
+      display: inline-block;
+      background: #eee;
+      border-radius: 4px;
+      padding: 0 0.4rem;
+      font-size: 0.75rem;
+      color: #555;
+      margin-left: 0.4rem;
+      vertical-align: middle;
     }
-    footer { font-size: 0.8rem; color: #999; margin-top: 3rem; }
+    figure { margin: 1.25rem 0; }
+    figure img { max-width: 100%; border: 1px solid #e5e5e5; border-radius: 8px; }
+    figcaption { font-size: 0.85rem; color: #666; margin-top: 0.5rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin-top: 1rem; }
+    th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid #e5e5e5; }
+    th { background: #f5f5f5; }
+    td.num, th.num { text-align: right; }
+    footer { font-size: 0.8rem; color: #999; margin: 3rem 0 2rem; }
   </style>
 </head>
 <body>
 
-  <h1><!-- Replace: Your Project Title --></h1>
-  <p class="subtitle"><!-- Replace: One-sentence description of what this project measures or predicts --></p>
+  <nav>
+    <a href="#numbers">Key numbers</a>
+    <a href="#how-to-read">How to read</a>
+    <a href="#timing">Timing</a>
+    <a href="#cities">Cities</a>
+    <a href="#intent">Intent</a>
+    <a href="#who">Who posts</a>
+    <a href="#caveats">Caveats</a>
+    <a href="#data">Data &amp; method</a>
+  </nav>
 
-  <section>
+  <header>
+    <h1>Temporal Dynamics of Connection-Seeking in PH r4r Subreddits</h1>
+    <p class="subtitle">Which Metro Manila cities post the most connection-seeking posts per resident, when they post, and what kind of connection they are looking for.</p>
+    <p>I collected 197,082 public posts from four Philippine r4r subreddits between August 2025 and August 2026 and parsed their timestamps, title tags, and city mentions. The short answer: Makati has by far the most posts per resident, posting peaks late at night and stays stable there month to month, and sexual-intent posts per resident climbed steadily over the year while platonic volume stayed flat.</p>
+  </header>
+
+  <section id="numbers">
     <h2>Key Numbers</h2>
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-value"><!-- value --></div>
-        <div class="kpi-label"><!-- KPI 1 label --></div>
+        <div class="kpi-value">2,894</div>
+        <div class="kpi-label">Makati posts per 100,000 residents, vs 746 in Manila and 593 in Quezon City <span class="scope">city-tagged</span></div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-value"><!-- value --></div>
-        <div class="kpi-label"><!-- KPI 2 label --></div>
+        <div class="kpi-value">26&ndash;28%</div>
+        <div class="kpi-label">of posts go up between 10 PM and 2 AM, stable across all 12 full months <span class="scope">all posts</span></div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-value"><!-- value --></div>
-        <div class="kpi-label"><!-- KPI 3 label --></div>
+        <div class="kpi-value">4&ndash;5</div>
+        <div class="kpi-label">platonic posts per 100,000 per month, flat all year (NCR) <span class="scope">city-tagged</span></div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-value">2 &rarr; 12</div>
+        <div class="kpi-label">sexual posts per 100,000 per month, Aug 2025 to Jul 2026 (NCR) <span class="scope">city-tagged</span></div>
       </div>
     </div>
   </section>
 
-  <section>
-    <h2><!-- Replace: Chart or Analysis Title --></h2>
-    <!--
-      Replace this placeholder with an actual chart.
-      Options:
-        - <img> tag pointing to a saved chart in output/figures/
-        - Inline Chart.js or Plotly script
-        - A table of results
-    -->
-    <div class="chart-placeholder">[ Replace with your chart or table ]</div>
-  </section>
-
-  <section>
-    <h2>Key Findings</h2>
+  <section id="how-to-read">
+    <h2>How to Read This Dashboard</h2>
     <ul>
-      <li><!-- Finding 1 --></li>
-      <li><!-- Finding 2 --></li>
-      <li><!-- Finding 3 --></li>
+      <li><strong>Two scopes.</strong> Only about 36% of posts name a Metro Manila city. City charts use those city-tagged posts only; timing and age charts use all posts. Every chart and card is labeled with its scope, because the two groups behave differently (see <a href="#caveats">caveats</a>).</li>
+      <li><strong>Per 100,000 residents.</strong> Posts divided by the city's 2024 census population, times 100,000. This lets a small city like Makati be compared fairly with Quezon City.</li>
+      <li><strong>Categories are subreddits, not a text classifier.</strong> phr4friends = platonic, phr4dating = romantic, dirtyphpr4r = sexual, phr4r_2 = general/mixed. I compare them separately so the mix of subreddit volumes does not distort the city rates.</li>
+      <li><strong>One city per post.</strong> A post that names two cities counts for the first one mentioned. "Metro Manila" alone is a region, not a city, so it stays untagged.</li>
+      <li><strong>Descriptive, not causal.</strong> These rates describe where and when people post. They do not show that a place causes the behavior, and Reddit posters are not a representative sample of residents.</li>
     </ul>
   </section>
 
-  <section>
-    <h2>Data Source</h2>
-    <p><!-- Describe your data source: name, URL, date range, format --></p>
+  <section id="timing">
+    <h2>When People Post</h2>
+
+    <figure>
+      <img src="assets/fig1_posts_by_hour_and_intent.png" alt="Stacked bars of post volume by hour of day in Manila time, split by subreddit category" />
+      <figcaption>Posts by hour (Manila time) and category. Volume builds through the evening and peaks late at night; about 27% of all posts fall between 10 PM and 2 AM. <span class="scope">all posts</span></figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/fig8_monthly_kpis.png" alt="Four line charts of monthly KPIs: posts per 100k, late-night share, platonic posts per 100k, sexual posts per 100k" />
+      <figcaption>The four KPIs by month, August 2025 to July 2026 (12 full months). Axes start at zero. The late-night share sits in a narrow 26&ndash;28% band, so it is stable enough to schedule around. Overall posts per 100k step up after September 2025; platonic volume is flat while sexual volume climbs. <span class="scope">mixed, labeled per panel</span></figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/fig4_rain_vs_posting.png" alt="Bar chart comparing average posts per day on rainy and dry days" />
+      <figcaption>Rain does not increase posting. Rainy days average about 530 posts vs 558 on dry days, and weekends matter more (about 582 vs 517). The "rainy weekend spike" idea from my problem statement does not show up in this data. <span class="scope">all posts</span></figcaption>
+    </figure>
+  </section>
+
+  <section id="cities">
+    <h2>Which Cities Post the Most</h2>
+
+    <figure>
+      <img src="assets/fig2_cities_per_capita.png" alt="Horizontal bar chart ranking Metro Manila cities by posts per 100,000 residents" />
+      <figcaption>Posts per 100,000 residents by city. Makati's rate is about 3.9x Manila's and 4.9x Quezon City's, even though Manila and Quezon City have more posts in absolute terms. <span class="scope">city-tagged</span></figcaption>
+    </figure>
+
+    <table>
+      <thead>
+        <tr><th>City</th><th class="num">Posts</th><th class="num">Per 100k</th><th class="num">Platonic per 100k</th><th class="num">Sexual per 100k</th><th class="num">Late-night share</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Makati</td><td class="num">8,965</td><td class="num">2,894</td><td class="num">464</td><td class="num">400</td><td class="num">19.6%</td></tr>
+        <tr><td>Manila</td><td class="num">14,199</td><td class="num">746</td><td class="num">105</td><td class="num">160</td><td class="num">24.9%</td></tr>
+        <tr><td>Quezon City</td><td class="num">18,287</td><td class="num">593</td><td class="num">65</td><td class="num">142</td><td class="num">22.2%</td></tr>
+        <tr><td>Mandaluyong</td><td class="num">2,244</td><td class="num">482</td><td class="num">37</td><td class="num">91</td><td class="num">24.2%</td></tr>
+        <tr><td>Taguig</td><td class="num">5,918</td><td class="num">452</td><td class="num">76</td><td class="num">96</td><td class="num">20.8%</td></tr>
+        <tr><td>Pasay</td><td class="num">1,942</td><td class="num">429</td><td class="num">31</td><td class="num">155</td><td class="num">24.9%</td></tr>
+        <tr><td>Pasig</td><td class="num">3,238</td><td class="num">380</td><td class="num">35</td><td class="num">73</td><td class="num">26.5%</td></tr>
+        <tr><td>Marikina</td><td class="num">1,645</td><td class="num">349</td><td class="num">43</td><td class="num">45</td><td class="num">22.5%</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size: 0.85rem; color: #666;">Top 8 of 16 NCR cities, full window. Rates use city-tagged posts and 2024 POPCEN population. The full table is in <code>output/tables/m5_city_kpis.csv</code> in the repo.</p>
+
+    <h3>Is Makati's lead a one-month spike?</h3>
+    <figure>
+      <img src="assets/fig9_monthly_posts_per_100k.png" alt="Line chart of monthly posts per 100k for Makati, Manila, Quezon City, Taguig, and Pasay" />
+      <figcaption>Monthly posts per 100k for the five focus cities. Makati leads in every month of the window. <span class="scope">city-tagged</span></figcaption>
+    </figure>
+    <figure>
+      <img src="assets/fig10_monthly_platonic_per_100k.png" alt="Line chart of monthly platonic posts per 100k for the five focus cities" />
+      <figcaption>Platonic posts per 100k by month. Steady across all five cities, with Makati on top throughout. <span class="scope">city-tagged</span></figcaption>
+    </figure>
+    <figure>
+      <img src="assets/fig11_monthly_sexual_per_100k.png" alt="Line chart of monthly sexual posts per 100k for the five focus cities" />
+      <figcaption>Sexual posts per 100k by month. Rising in all five cities over the year, and Makati still leads every month. <span class="scope">city-tagged</span></figcaption>
+    </figure>
+  </section>
+
+  <section id="intent">
+    <h2>What Kind of Connection</h2>
+
+    <figure>
+      <img src="assets/fig3_intent_mix_by_city.png" alt="Grouped bar chart of subreddit category rates by city" />
+      <figcaption>Intent mix by city. Pasay has the highest sexual share (36.1% of its posts); Muntinlupa (18.5%) and Taguig (16.9%) have the highest platonic shares. Makati's sexual share is only 13.8%, so it is a large general market rather than a sexual-skewed one. <span class="scope">city-tagged</span></figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/fig6_city_segments.png" alt="Scatter plot of cities by late-night share versus sexual posts per 100k" />
+      <figcaption>City segments: late-night share vs sexual posts per 100k. This separates the sexual-skewed cities (Pasay) from the big general market (Makati, high volume but lower late-night and sexual shares). <span class="scope">city-tagged</span></figcaption>
+    </figure>
+
+    <h3>What I would do with this</h3>
+    <ul>
+      <li><strong>Pilot a general social space in Makati.</strong> It has the most connection-seeking posts per resident and the largest absolute audience in every category. Late-night programming matters less there than in other cities.</li>
+      <li><strong>Use Pasay for sexual-skewed outreach.</strong> Highest sexual share and a late-night share similar to Manila, but its sexual rate per resident (155) is still below Makati's (400). It is the most sexual-skewed city, not the biggest sexual market.</li>
+      <li><strong>Try friendship-oriented programming in Muntinlupa and Taguig.</strong> They have the highest platonic shares among the larger cities.</li>
+    </ul>
+    <p>If one city has to be chosen first, Makati is the safest test for overall demand. These are descriptive rates, so treat them as a shortlist for pilots, not proof.</p>
+  </section>
+
+  <section id="who">
+    <h2>Who Posts</h2>
+
+    <figure>
+      <img src="assets/fig5_gender.png" alt="Grouped bars of post counts and engagement by seeker gender and category" />
+      <figcaption>Gender comes from the title tag (M4F = a man looking for a woman); I use M and F only, about 98% of posts. Men are about 62% of posts overall, but women are the majority in platonic and romantic posts, and women get more upvotes in every category. <span class="scope">all M/F-tagged posts</span></figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/fig7_age_intent.png" alt="Bar chart of intent shares by age band" />
+      <figcaption>Intent mix by age band. Under-30 posts are mostly platonic (60% for 18&ndash;24, 65% for 25&ndash;29); 35+ posts are mostly sexual (57%). The general r4r subreddit is left out so the shares add to 100%. <span class="scope">all age-tagged posts</span></figcaption>
+    </figure>
+  </section>
+
+  <section id="caveats">
+    <h2>Coverage and Caveats</h2>
+
+    <figure>
+      <img src="assets/fig12_city_coverage.png" alt="Stacked bars comparing subreddit mix of city-tagged posts versus posts with no city" />
+      <figcaption>Subreddit mix: city-tagged vs no-city posts. Untagged posts are more platonic (34.3% vs 13.8%) and more late-night (29.4% vs 22.9%), so the city view likely understates platonic and late-night demand. <span class="scope">all posts, split by tagging</span></figcaption>
+    </figure>
+
+    <ul>
+      <li>Only about 36% of posts name a city, and tagging is voluntary. The city results are a city-only view, not a description of all posts.</li>
+      <li>City matching keeps the first city when a post lists more than one.</li>
+      <li>The categories are subreddits, not post-level intent labels. The general r4r subreddit is a mixed bucket.</li>
+      <li>Reddit posters are not a representative sample of city residents.</li>
+      <li>These are descriptive rates, not evidence that a place causes a behavior.</li>
+      <li>Small cities like San Juan can show high per-capita rates from a few hundred posts.</li>
+    </ul>
+  </section>
+
+  <section id="data">
+    <h2>Data and Method</h2>
+    <p><strong>Posts:</strong> public exports from the <a href="https://arctic-shift.photon-reddit.com/">Arctic Shift</a> Reddit archive (the documented backup to the official API, which caps listings at the 1,000 most recent posts), covering phr4r_2, phr4friends, phr4dating, and dirtyphpr4r. Analysis window: August 2025 to August 2026, 197,082 posts after cleaning and deduplication.</p>
+    <p><strong>Reference data:</strong> PSGC 2Q 2026 city names for the gazetteer matcher, 2024 POPCEN population for the per-capita rates, and Open-Meteo daily weather for the rain check.</p>
+    <p><strong>Pipeline:</strong> <code>ingest.py</code> collects raw exports, <code>transform.py</code> cleans and anonymizes them and parses time, age, gender, and city fields, <code>analysis.sql</code> runs the base queries, and two notebooks produce the charts and KPI tables on this page. Raw exports contain usernames and post text and stay local; the shareable clean dataset drops them. Setup and rebuild steps are in the repo README.</p>
+    <p><strong>Go deeper:</strong>
+      <a href="https://github.com/lordgpm/dep-data-engineering-lord_marin/blob/main/reports/m5_stakeholder_brief.md">stakeholder brief</a> &middot;
+      <a href="https://github.com/lordgpm/dep-data-engineering-lord_marin/blob/main/notebooks/04_insights.ipynb">M4 notebook</a> &middot;
+      <a href="https://github.com/lordgpm/dep-data-engineering-lord_marin/blob/main/notebooks/05_segments.ipynb">M5 notebook</a> &middot;
+      <a href="https://github.com/lordgpm/dep-data-engineering-lord_marin">GitHub repo</a>
+    </p>
   </section>
 
   <footer>
-    Built by <!-- Your Name --> &middot; DEP Data Engineering Open Track 2026 &middot;
-    <a href="https://github.com/<!-- your-username/your-repo -->">GitHub Repo</a>
+    Built by Lord Gideon Marin &middot; DEP Data Engineering Open Track 2026 &middot;
+    <a href="https://github.com/lordgpm/dep-data-engineering-lord_marin">GitHub Repo</a>
   </footer>
 
 </body>
