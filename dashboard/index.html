@@ -81,7 +81,7 @@
   <header>
     <h1>Temporal Dynamics of Connection-Seeking in PH r4r Subreddits</h1>
     <p class="subtitle">Which Metro Manila cities post the most connection-seeking posts per resident, when they post, and what kind of connection they are looking for.</p>
-    <p>I collected 197,082 public posts from four Philippine r4r subreddits between August 2025 and August 2026 and parsed their timestamps, title tags, and city mentions. The short answer: Makati has by far the most posts per resident, posting peaks late at night and stays stable there month to month, and sexual-intent posts per resident climbed steadily over the year while platonic volume stayed flat.</p>
+    <p>I collected 197,082 public posts from four Philippine r4r subreddits between August 2025 and August 2026, then parsed their timestamps, title tags, and city mentions. Makati has by far the most posts per resident. Posting peaks late at night, and that has barely changed from month to month. Over the same year, sexual posts per resident climbed steadily while platonic posts stayed flat.</p>
   </header>
 
   <section id="numbers">
@@ -109,11 +109,11 @@
   <section id="how-to-read">
     <h2>How to Read This Dashboard</h2>
     <ul>
-      <li><strong>Two scopes.</strong> Only about 36% of posts name a Metro Manila city. City charts use those city-tagged posts only; timing and age charts use all posts. Every chart and card is labeled with its scope, because the two groups behave differently (see <a href="#caveats">caveats</a>).</li>
-      <li><strong>Per 100,000 residents.</strong> Posts divided by the city's 2024 census population, times 100,000. This lets a small city like Makati be compared fairly with Quezon City.</li>
-      <li><strong>Categories are subreddits, not a text classifier.</strong> phr4friends = platonic, phr4dating = romantic, dirtyphpr4r = sexual, phr4r_2 = general/mixed. I compare them separately so the mix of subreddit volumes does not distort the city rates.</li>
-      <li><strong>One city per post.</strong> A post that names two cities counts for the first one mentioned. "Metro Manila" alone is a region, not a city, so it stays untagged.</li>
-      <li><strong>Descriptive, not causal.</strong> These rates describe where and when people post. They do not show that a place causes the behavior, and Reddit posters are not a representative sample of residents.</li>
+      <li><strong>Two different scopes.</strong> Only about 36% of posts name a Metro Manila city. The city charts use only those posts, while the timing and age charts use all posts. I label every chart and card with its scope because the two groups behave differently (see <a href="#caveats">caveats</a>).</li>
+      <li><strong>Per 100,000 residents.</strong> I divide each city's posts by its 2024 census population and multiply by 100,000. That lets Makati be compared fairly with Quezon City, which has about ten times as many residents.</li>
+      <li><strong>Categories are subreddits.</strong> I did not use a text classifier. phr4friends = platonic, phr4dating = romantic, dirtyphpr4r = sexual, phr4r_2 = general/mixed. I compare them separately so the mix of subreddit volumes does not distort the city rates.</li>
+      <li><strong>One city per post.</strong> A post that names two cities counts for the first one mentioned. "Metro Manila" alone is a region and not a city, so it stays untagged.</li>
+      <li><strong>Descriptive and not causal.</strong> These rates describe where and when people post. They do not show that a place causes the behavior, and Reddit posters are not a representative sample of residents.</li>
     </ul>
   </section>
 
@@ -127,7 +127,7 @@
 
     <figure>
       <img src="assets/fig8_monthly_kpis.png" alt="Four line charts of monthly KPIs: posts per 100k, late-night share, platonic posts per 100k, sexual posts per 100k" />
-      <figcaption>The four KPIs by month, August 2025 to July 2026 (12 full months). Axes start at zero. The late-night share sits in a narrow 26&ndash;28% band, so it is stable enough to schedule around. Overall posts per 100k step up after September 2025; platonic volume is flat while sexual volume climbs. <span class="scope">mixed, labeled per panel</span></figcaption>
+      <figcaption>The four KPIs by month, August 2025 to July 2026 (12 full months). The vertical axis of each panel starts at zero, so small month-to-month changes do not look dramatic. Late-night share stays inside a narrow 26&ndash;28% band, which is steady enough to plan a schedule around. Posts per 100k step up after September 2025. Platonic volume stays flat while sexual volume climbs. <span class="scope">mixed, labeled per panel</span></figcaption>
     </figure>
 
     <figure>
@@ -189,13 +189,13 @@
       <figcaption>City segments: late-night share vs sexual posts per 100k. This separates the sexual-skewed cities (Pasay) from the big general market (Makati, high volume but lower late-night and sexual shares). <span class="scope">city-tagged</span></figcaption>
     </figure>
 
-    <h3>What I would do with this</h3>
+    <h3>What we can do with this</h3>
     <ul>
-      <li><strong>Pilot a general social space in Makati.</strong> It has the most connection-seeking posts per resident and the largest absolute audience in every category. Late-night programming matters less there than in other cities.</li>
-      <li><strong>Use Pasay for sexual-skewed outreach.</strong> Highest sexual share and a late-night share similar to Manila, but its sexual rate per resident (155) is still below Makati's (400). It is the most sexual-skewed city, not the biggest sexual market.</li>
-      <li><strong>Try friendship-oriented programming in Muntinlupa and Taguig.</strong> They have the highest platonic shares among the larger cities.</li>
+      <li><strong>Pilot a general social space in Makati, early in the evening.</strong> Makati leads every category per resident (2,894 per 100k overall, 464 platonic, 400 sexual), and it has the lowest late-night share of the top cities (19.6%). I cannot fully explain the size of Makati's lead. The census counts people where they live, not where they work, so if many Makati posters are there for work and live elsewhere, the city's real audience is larger than its resident count and its per-capita rate is inflated. Makati's earlier posting hours would fit that explanation. The post data cannot confirm it, because I cannot tell whether a poster lives in Makati or only works there.</li>
+      <li><strong>Test friendship-oriented programs for people under 30 in Taguig or Quezon City.</strong> Taguig pairs a high platonic share (16.9%) with a solid number of posts (5,918). Quezon City (2,017 platonic posts) and Manila (1,995) have the largest raw counts of platonic posts. Muntinlupa actually has the highest platonic share at 18.5%, but it only has 1,414 posts in total, so it is not in the top 8. Across all posts, 58% of M/F-tagged platonic posts come from women, and about 84% of platonic posts with an age in the title come from people under 30. Of the under-30 posts in the three intent subreddits, 60&ndash;65% are platonic.</li>
+      <li><strong>Use Pasay for late-night sexual health outreach, or Manila for reach.</strong> Sexual posts make up 36.1% of Pasay's posts, the highest share of any city, and 24.9% of its posts are late-night. Manila has a slightly higher rate of sexual posts per resident (160 vs 155 per 100k) and about four times as many sexual posts (3,047 vs 702). Pasay is the more concentrated audience, and Manila is the larger one. Sexual posts are mostly from men (79% of M/F-tagged sexual posts), and they make up 57% of posts from people aged 35 and over in the three intent subreddits.</li>
     </ul>
-    <p>If one city has to be chosen first, Makati is the safest test for overall demand. These are descriptive rates, so treat them as a shortlist for pilots, not proof.</p>
+    <p>If only one city can be tried first, Makati is the safest bet for overall demand. These rates only describe what was posted. They do not prove that a place causes the behavior, or that anyone who posted would show up to an event, so treat the list above as a starting point rather than a fixed plan.</p>
   </section>
 
   <section id="who">
@@ -221,18 +221,20 @@
     </figure>
 
     <ul>
-      <li>Only about 36% of posts name a city, and tagging is voluntary. The city results are a city-only view, not a description of all posts.</li>
+      <li>The population figures may be the wrong denominator in business districts. I divide each city's posts by its 2024 census population, which counts people where they live. In cities like Makati and Taguig, many posters may work there during the day and live somewhere else. If so, those cities have more potential posters than their resident count suggests, and their per-capita rates are inflated. I cannot check this, because the data does not show whether a poster lives or works in the city they name.</li>
+      <li>Posts without a city are different from posts with one. Only about 36% of posts name a city, since the subreddits do not usually require a location. Untagged posts are much more platonic (34.3% vs 13.8%) and more late-night (29.4% vs 22.9%) than city-tagged posts. My guess is that people who plan to meet in person name a city to coordinate, while people looking for an online chat late at night do not need to. I cannot measure that intent directly, so the city results should be read as a view of city-tagged posts only.</li>
+      <li>Spam, sellers, and bot accounts were not removed. I deduplicated the posts across the exports, but I did not filter out commercial posts or bots. If those are common in the sexual subreddit, they could inflate the sexual counts in busy areas like Pasay and Manila. I have not checked how many there are.</li>
       <li>City matching keeps the first city when a post lists more than one.</li>
-      <li>The categories are subreddits, not post-level intent labels. The general r4r subreddit is a mixed bucket.</li>
+      <li>The categories are from the subreddits. The general r4r subreddit is a mixed bucket.</li>
       <li>Reddit posters are not a representative sample of city residents.</li>
-      <li>These are descriptive rates, not evidence that a place causes a behavior.</li>
+      <li>These are descriptive rates only.</li>
       <li>Small cities like San Juan can show high per-capita rates from a few hundred posts.</li>
     </ul>
   </section>
 
   <section id="data">
     <h2>Data and Method</h2>
-    <p><strong>Posts:</strong> public exports from the <a href="https://arctic-shift.photon-reddit.com/">Arctic Shift</a> Reddit archive (the documented backup to the official API, which caps listings at the 1,000 most recent posts), covering phr4r_2, phr4friends, phr4dating, and dirtyphpr4r. Analysis window: August 2025 to August 2026, 197,082 posts after cleaning and deduplication.</p>
+    <p><strong>Posts:</strong> public exports from the <a href="https://arctic-shift.photon-reddit.com/">Arctic Shift</a> Reddit archive for phr4r_2, phr4friends, phr4dating, and dirtyphpr4r. I used the archive instead of the official Reddit API because the API only returns the 1,000 most recent posts. After cleaning and deduplication, the window from August 2025 to August 2026 has 197,082 posts.</p>
     <p><strong>Reference data:</strong> PSGC 2Q 2026 city names for the gazetteer matcher, 2024 POPCEN population for the per-capita rates, and Open-Meteo daily weather for the rain check.</p>
     <p><strong>Pipeline:</strong> <code>ingest.py</code> collects raw exports, <code>transform.py</code> cleans and anonymizes them and parses time, age, gender, and city fields, <code>analysis.sql</code> runs the base queries, and two notebooks produce the charts and KPI tables on this page. Raw exports contain usernames and post text and stay local; the shareable clean dataset drops them. Setup and rebuild steps are in the repo README.</p>
     <p><strong>Go deeper:</strong>
